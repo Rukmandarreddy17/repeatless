@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.env.development
+
+# Temp/System files
+.DS_Store
+Thumbs.db
+.gemini/
+.agents/
+walkthrough.md
+task.md
+implementation_plan.md
+*.log
